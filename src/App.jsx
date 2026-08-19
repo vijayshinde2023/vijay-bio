@@ -4,6 +4,7 @@ import {
   Mail, Phone, Linkedin, ArrowUpRight, CheckCircle2, Circle,
   CornerDownRight, Sparkles,
 } from "lucide-react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 const FONTS = `
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap');
@@ -779,6 +780,7 @@ export default function BioSite() {
       <Skills />
       <Contact />
       <Footer />
+      <SpeedInsights />
     </div>
   );
 }
